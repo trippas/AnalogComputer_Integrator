@@ -9,4 +9,7 @@ This project design is based on classic analog computers with a modern approach 
 - SJ input
 - IC input
 
-- OP (operate) and R (reset) inputs are implemented to be used with external control signals, HOLD mode is also posible. 
+- OP (operate) and R (reset) inputs are implemented to be used with external control signals, HOLD mode is also posible.
+  
+<img width="940" height="865" alt="unnamed" src="https://github.com/user-attachments/assets/25830281-33af-4127-8009-6f27cace1fc2" />
+<img width="756" height="727" alt="unnamed" src="https://github.com/user-attachments/assets/f8bcb542-e6c9-4c4f-bbe0-ebd93818e4ec" />
